@@ -11,6 +11,19 @@
 
 ---
 
+## Screenshots
+
+### Overall view
+![SolarSmart overall view](./public/screenshots/overview.jpg)
+
+### PV cell chemistry selection
+![Selecting polycrystalline PV cells](./public/screenshots/pv-cell-chemistry.jpg)
+
+### Sun view and obstacle removal
+![Sun view after removing an obstacle](./public/screenshots/sun-view-obstacle-removal.jpg)
+
+---
+
 ## How to Run Locally
 
 ```bash
